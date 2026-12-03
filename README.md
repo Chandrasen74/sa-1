@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/sa-1/  
 **Repository:** https://github.com/Chandrasen74/sa-1
 
+![Demo GIF of sa-1](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of sa-1](screenshot.png)
+
+
+</details>
 
 ## Overview
 `sa-1` is a HTML project.
